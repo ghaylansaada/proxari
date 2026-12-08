@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+	<!-- Base application theme — Midnight Horizon edge-to-edge chrome -->
+	<style name="Base.Theme.Proxari" parent="Theme.Material3.Dark.NoActionBar">
+		<item name="colorPrimary">@color/accent</item>
+		<item name="colorOnPrimary">@color/on_primary</item>
+		<item name="colorSurface">@color/surface_dark</item>
+		<item name="android:windowBackground">@color/bg_dark</item>
+		<item name="android:statusBarColor">@color/bg_dark</item>
+		<item name="android:navigationBarColor">@color/surface_dark</item>
+	</style>
+</resources>

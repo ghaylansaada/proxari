@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Proxari</string>
+    <string name="service_running">Service running</string>
+    <string name="service_stopped">Service stopped</string>
+    <string name="tunnel_connected">Tunnel: connected</string>
+    <string name="tunnel_disconnected">Tunnel: disconnected</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_stop">Stop</string>
+</resources>

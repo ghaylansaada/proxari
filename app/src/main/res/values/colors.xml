@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Midnight Horizon (Compose theme + system chrome) -->
+    <color name="bg_dark">#FF0F1115</color>
+    <color name="surface_dark">#FF171B22</color>
+    <color name="card_bg">#FF212730</color>
+    <color name="text_primary">#FFF1F5F9</color>
+    <color name="text_secondary">#FF94A3B8</color>
+    <color name="accent">#FFFDBA74</color>
+    <color name="on_primary">#FF431407</color>
+    <color name="accent_secondary">#FF94A3B8</color>
+    <color name="accent_tertiary">#FF818CF8</color>
+    <color name="outline">#FF334155</color>
+
+    <color name="status_online">#FF4ADE80</color>
+    <color name="status_offline">#FFFB7185</color>
+    <color name="status_ok">#FF4ADE80</color>
+    <color name="status_fail">#FFFB7185</color>
+
+    <color name="event_info">#FF38BDF8</color>
+    <color name="event_success">#FF4ADE80</color>
+    <color name="event_warning">#FFFACC15</color>
+    <color name="event_error">#FFFB7185</color>
+    <color name="event_network">#FF2DD4BF</color>
+</resources>
